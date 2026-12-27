@@ -26,10 +26,8 @@ public:
 int main(int argc, char *argv[])
 {
     Solution solution;
-
     std::vector<int> nums = {2, 7, 11, 15};
     int target = 9;
-
     std::vector<int> result = solution.twoSum(nums, target);
 
     if (!result.empty())
