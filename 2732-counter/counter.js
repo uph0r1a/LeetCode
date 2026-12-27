@@ -2,16 +2,12 @@
  * @param {number} n
  * @return {Function} counter
  */
-var createCounter = function(n) {
-    
-    return function() {
-        return n++
-    };
-};
+let createCounter = (n) => () => n++;
 
-/** 
- * const counter = createCounter(10)
- * counter() // 10
- * counter() // 11
- * counter() // 12
- */
+// Test
+const counter = createCounter(10);
+
+console.log(counter()); // 10
+console.log(counter()); // 11
+console.log(counter()); // 12
+console.log(counter()); // 13
