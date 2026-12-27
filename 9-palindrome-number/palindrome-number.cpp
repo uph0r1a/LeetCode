@@ -1,12 +1,19 @@
-class Solution {
+#include <iostream>
+
+class Solution
+{
 public:
-    bool isPalindrome(int x) {
-        if (x < 0 || (x % 10 == 0 && x != 0)) {
+    bool isPalindrome(int x)
+    {
+        if (x < 0 || (x % 10 == 0 && x != 0))
+        {
             return false;
         }
 
         int reversedHalf = 0;
-        while (x > reversedHalf) {
+
+        while (x > reversedHalf)
+        {
             reversedHalf = reversedHalf * 10 + x % 10;
             x /= 10;
         }
@@ -14,3 +21,20 @@ public:
         return (x == reversedHalf) || (x == reversedHalf / 10);
     }
 };
+
+int main()
+{
+    Solution solution;
+    int x = 121;
+
+    if (solution.isPalindrome(x))
+    {
+        std::cout << x << " is a palindrome." << std::endl;
+    }
+    else
+    {
+        std::cout << x << " is not a palindrome." << std::endl;
+    }
+
+    return 0;
+}
